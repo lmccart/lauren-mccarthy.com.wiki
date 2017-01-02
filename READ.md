@@ -9,3 +9,4 @@
 * http://www.e-flux.com/journal/44/60141/testo-junkie-sex-drugs-and-biopolitics/
 * https://socialmediacollective.org/reading-lists/critical-algorithm-studies/
 * http://contemporary-home-computing.org/art-and-tech/not/
+* http://disnovation.org/fnc2/
