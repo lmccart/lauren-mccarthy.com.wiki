@@ -1,0 +1,11 @@
+* https://www.amazon.com/Art-Attack-Midnight-Politics-Guerrilla/dp/0060969512
+* http://emigre.com/Editorial.php?sect=1&id=14
+* http://www.publicseminar.org/2016/12/can-art-save-us-from-bullshit/#.WGp1JbYrLXF
+* https://artisticactivism.org/reading-list/
+* http://autonomedia.org/
+* https://cidadeinseguranca.files.wordpress.com/2012/02/deleuze_control.pdf
+* http://bombmagazine.org/article/1599/
+* http://www.artandresearch.org.uk/v1n2/mouffe.html
+* http://www.e-flux.com/journal/44/60141/testo-junkie-sex-drugs-and-biopolitics/
+* https://socialmediacollective.org/reading-lists/critical-algorithm-studies/
+* http://contemporary-home-computing.org/art-and-tech/not/
