@@ -10,3 +10,4 @@
 * https://socialmediacollective.org/reading-lists/critical-algorithm-studies/
 * http://contemporary-home-computing.org/art-and-tech/not/
 * http://disnovation.org/fnc2/
+* http://sites.psu.edu/comm292/wp-content/uploads/sites/5180/2014/10/Perini-Art_as_Intervention.pdf
