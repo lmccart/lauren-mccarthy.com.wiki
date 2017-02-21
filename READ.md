@@ -11,6 +11,7 @@
 * http://contemporary-home-computing.org/art-and-tech/not/
 * http://disnovation.org/fnc2/
 * http://sites.psu.edu/comm292/wp-content/uploads/sites/5180/2014/10/Perini-Art_as_Intervention.pdf
+* https://dl.dropboxusercontent.com/u/5554064/CMU/digital-storytelling/Manifesto-List.pdf
 
 
 Brown, Nikki. Private Politics and Public Voices: Black Women’s Activism from World War I to the New Deal.
